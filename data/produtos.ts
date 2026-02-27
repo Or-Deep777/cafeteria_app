@@ -1,0 +1,42 @@
+export const produtos = [
+    {
+        id: 1,
+        nome:"Café Expresso",
+        descricao: "Café bom",
+        preco:6.0,
+        imagem: require("../assets/cafe-expresso.jpg"),
+        categoria: "bebidas",
+    },
+    {
+        id: 2,
+        nome:"Cappuccino",
+        descricao: "Café melhor",
+        preco:10.0,
+        imagem: require("../assets/cappuccino.jpg"),
+        categoria: "bebidas",
+    },
+    {
+        id: 3,
+        nome:"Bolo de Chocolate",
+        descricao: "Bolo bom",
+        preco:8.0,
+        imagem: require("../assets/bolo-chocolate.webp"),
+        categoria: "bebidas",
+    },
+    {
+        id: 4,
+        nome:"Latte",
+        descricao: "Leite bom",
+        preco:10.0,
+        imagem: require("../assets/latte.webp"),
+        categoria: "bebidas",
+    },
+    {
+        id: 5,
+        nome:"Torta de Limão",
+        descricao: "Bolo melhor",
+        preco:10.0,
+        imagem: require("../assets/torta-limao.webp"),
+        categoria: "bebidas",
+    },
+]
